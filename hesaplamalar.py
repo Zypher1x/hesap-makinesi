@@ -1,4 +1,3 @@
-
 def parantez_bul(ifade):
     baslangic = -1
     seviye = 0
@@ -21,7 +20,6 @@ def parantez_bul(ifade):
 
 def ifade_hesapla(ifade):
 
-    # Parantezleri hesapla
     while "(" in ifade:
         baslangic, bitis = parantez_bul(ifade)
 
