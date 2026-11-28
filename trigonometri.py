@@ -25,5 +25,3 @@ def ucgen_koordinatlari(aci, genislik=200):
     yukseklik = math.tan(math.radians(aci)) * genislik
 
     return (50, 250), (50 + genislik, 250), (50, 250 - yukseklik)
-
-print(ucgen_koordinatlari(45))
