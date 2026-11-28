@@ -1,4 +1,3 @@
-
 import math
 
 def ussu_alma(sayi, us):
